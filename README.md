@@ -12,7 +12,9 @@
 
 - The original HTML artwork, animation and gaming pages remain available.
 - Archive notices explain that old server IPs, plugin lists, game statuses, example news, links and configuration may be outdated.
-- The former Discord webhook token has been removed from the **current** `script.js`. **Revoke the old webhook in Discord**: public Git history and previously cached copies may still contain it. Never put a fresh webhook or API token in front-end code.
+- No Discord webhooks remain in the current files. The one in `script.js` was removed in November 2026 and the one in `minecraft/fnsmp-report.html` in December 2026; that report form now opens an email draft instead. **Both webhooks must still be deleted in Discord** (Server Settings → Integrations → Webhooks), because public Git history keeps the old URLs. Never put a webhook or API token in front-end code.
+- The animated logo and banner are served as animated WebP (`FreakyNiggasLogo.webp`, `FreakyNiggasBanner.webp`), about 0.9 MB instead of 8 MB. The original GIFs stay in the repository for history. Fonts are self-hosted in `fonts/`.
+- Pages link to each other with `/freakyniggas/...` paths instead of the full `https://faizzzlol.github.io/...` address. Canonical and social-preview URLs stay absolute.
 - The historic feedback page now creates an email draft to **fnsquadofficial@gmail.com**. It does not submit data automatically and does not claim a message was received before the sender sends it.
 - The old Valorant navigation points to an explanatory archive page because no standalone Valorant page was present in the historical source when it was reviewed.
 - Changes preserve the original visual identity; the current site handles present-day news, community information and policies.
@@ -37,8 +39,10 @@ freakyniggas/
 ├── feedback.html           # Feedback form
 ├── styles.css              # Legacy styles
 ├── script.js               # Legacy scripts
-├── FreakyNiggasLogo.gif    # FN logo (used in nav & favicon)
-├── FreakyNiggasBanner.gif  # Hero banner
+├── FreakyNiggasLogo.webp   # FN logo (nav and footer; original .gif kept for history)
+├── FreakyNiggasLogo.png    # Favicon and social preview
+├── FreakyNiggasBanner.webp # Hero banner (original .gif kept for history)
+├── fonts/                  # Self-hosted web fonts
 └── minecraft/
     ├── index.html          # Minecraft servers page
     ├── Freaky_Niggas_SMP.jpg
@@ -72,11 +76,13 @@ freakyniggas/
 
 - Pure **HTML / CSS / JS** — no frameworks
 - Hosted on **GitHub Pages**
-- Fonts: `Barlow Condensed`, `DM Mono` via Google Fonts
+- Fonts: `Barlow`, `Barlow Condensed`, `DM Mono` and `Inter`, self-hosted in `fonts/`
 
 ---
 
 ## 🖥️ Minecraft Servers
+
+> **Historical addresses.** These are the original-era servers. FN Squad does not vouch for whatever runs at these addresses now. For the current FN SMP, see https://fnsquadofficial.github.io/v2/fn-smp/.
 
 | Server | IP | Platform | Version |
 |--------|----|----------|---------|
