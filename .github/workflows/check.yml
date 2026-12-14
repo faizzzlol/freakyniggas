@@ -1,0 +1,26 @@
+name: Check for secrets
+
+# Fails if a webhook, token or private key is committed to the site files.
+# Anything in these files is public on the website, so secrets must never be added here.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  secrets:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - name: Look for secrets in the current files
+        run: |
+          pattern='discord(app)?\.com/api/webhooks/[0-9]+/[A-Za-z0-9_-]+|gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{30,}|AKIA[0-9A-Z]{16}|AIza[0-9A-Za-z_-]{35}|xox[abprs]-[A-Za-z0-9-]{10,}|-----BEGIN [A-Z ]*PRIVATE KEY'
+          if grep -rnIE --exclude-dir=.git "$pattern" . ; then
+            echo "::error::A secret was found above. Remove it, and revoke it with the service that issued it."
+            exit 1
+          fi
+          echo "No secrets found."
