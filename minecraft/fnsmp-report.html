@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Report — FN SMP</title>
   <meta name="description" content="Report bugs, issues, or players on FN SMP. Your reports go directly to the server team."/>
-  <link rel="icon" type="image/png" href="https://faizzzlol.github.io/freakyniggas/minecraft/FN_SMP_LOGO.png"/>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,700;0,900;1,700;1,900&family=DM+Mono:wght@400;500&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="icon" type="image/png" href="/freakyniggas/minecraft/FN_SMP_LOGO.png"/>
+  <link href="/freakyniggas/fonts/fonts.css" rel="stylesheet"/>
   <style>
     :root {
       --bg:         #080808;
@@ -703,15 +703,23 @@
       .severity-btn:last-child { border-bottom: none; }
     }
   </style>
+  <link rel="stylesheet" href="/freakyniggas/legacy-archive.css">
 </head>
 <body>
+<aside class="fn-archive-notice" aria-label="FN Squad original-era archive notice">
+  <div class="fn-archive-notice__inner">
+    <span class="fn-archive-notice__eyebrow">FN SQUAD / ORIGINAL ERA / ARCHIVE</span>
+    <p><strong>You're visiting our preserved original website.</strong> Some names, links, news examples and server details are historical and may be outdated. <span lang="ms">Ini laman web lama FN Squad; maklumatnya mungkin tidak lagi terkini.</span></p>
+  </div>
+  <a class="fn-archive-notice__link" href="https://fnsquadofficial.github.io/v2/community/#report">Report an issue on the current site ↗</a>
+</aside>
 
   <div id="scroll-progress"></div>
 
   <!-- ── NAV ── -->
   <nav id="main-nav">
-    <a class="nav-logo" href="https://faizzzlol.github.io/freakyniggas/">
-      <img src="https://faizzzlol.github.io/freakyniggas/FreakyNiggasLogo.png" alt="FN"
+    <a class="nav-logo" href="/freakyniggas/">
+      <img src="/freakyniggas/FreakyNiggasLogo.png" alt="FN"
            onerror="this.style.display='none'"/>
       <span class="nav-wordmark">Freaky Niggas</span>
     </a>
@@ -719,21 +727,21 @@
       <span></span><span></span><span></span>
     </button>
     <ul class="nav-center">
-      <li><a href="https://faizzzlol.github.io/freakyniggas/">Home</a></li>
-      <li><a href="https://faizzzlol.github.io/freakyniggas/minecraft">Minecraft</a></li>
-      <li><a href="https://faizzzlol.github.io/freakyniggas/minecraft/fnsmp.html">FN SMP</a></li>
+      <li><a href="/freakyniggas/">Home</a></li>
+      <li><a href="/freakyniggas/minecraft">Minecraft</a></li>
+      <li><a href="/freakyniggas/minecraft/fnsmp.html">FN SMP</a></li>
       <li><a href="#" class="active">Report</a></li>
     </ul>
     <div class="nav-right">
       <span class="nav-version">REPORT</span>
-      <a href="https://faizzzlol.github.io/freakyniggas/minecraft/fnsmp.html" class="nav-back">
+      <a href="/freakyniggas/minecraft/fnsmp.html" class="nav-back">
         ← Back to SMP
       </a>
     </div>
     <div class="mobile-menu" id="mobile-menu" role="navigation">
-      <a href="https://faizzzlol.github.io/freakyniggas/">🏠 Home</a>
-      <a href="https://faizzzlol.github.io/freakyniggas/minecraft">⛏ Minecraft</a>
-      <a href="https://faizzzlol.github.io/freakyniggas/minecraft/fnsmp.html">🌐 FN SMP</a>
+      <a href="/freakyniggas/">🏠 Home</a>
+      <a href="/freakyniggas/minecraft">⛏ Minecraft</a>
+      <a href="/freakyniggas/minecraft/fnsmp.html">🌐 FN SMP</a>
       <a href="#">📋 Submit Report</a>
     </div>
   </nav>
@@ -743,17 +751,17 @@
     <!-- ── PAGE HEADER ── -->
     <div class="page-header">
       <div class="breadcrumb">
-        <a href="https://faizzzlol.github.io/freakyniggas/">FN</a>
+        <a href="/freakyniggas/">FN</a>
         <span class="breadcrumb-sep">/</span>
-        <a href="https://faizzzlol.github.io/freakyniggas/minecraft">Minecraft</a>
+        <a href="/freakyniggas/minecraft">Minecraft</a>
         <span class="breadcrumb-sep">/</span>
-        <a href="https://faizzzlol.github.io/freakyniggas/minecraft/fnsmp.html">FN SMP</a>
+        <a href="/freakyniggas/minecraft/fnsmp.html">FN SMP</a>
         <span class="breadcrumb-sep">/</span>
         <span>Report</span>
       </div>
       <div class="page-title">Submit<br/>Report</div>
       <div class="page-sub">// FN SMP Transparency System</div>
-      <div class="page-desc">Bug, issue, atau player misbehave? Report kat sini terus — admin team dapat notif Discord dalam masa nyata.</div>
+      <div class="page-desc">Bug, issue, atau player misbehave? Isi borang ni dan e-mel kau akan buka draf laporan untuk admin team. Archive page: for current help, see the FN Squad reporting guide.</div>
     </div>
 
     <!-- ── MAIN CONTENT ── -->
@@ -981,11 +989,11 @@
           <button class="btn-back-step" onclick="goToStep1()">← Back</button>
           <button class="btn-submit" id="btn-submit" onclick="submitReport()">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
-            Send Report
+            Create Email Report
           </button>
           <div class="submit-note">
-            Report dikirim terus ke Discord admin team.<br/>
-            No account needed · No personal data collected.
+            Opens an email draft to the FN Squad team. Nothing is sent until you press Send.<br/>
+            Laporan dibuka sebagai draf e-mel; hantar sendiri melalui aplikasi e-mel anda.
           </div>
         </div>
 
@@ -1001,9 +1009,9 @@
     <!-- ── SUCCESS SCREEN ── -->
     <div id="success-screen">
       <div class="success-icon">✓</div>
-      <div class="success-title">Report<br/>Sent</div>
-      <div class="success-sub">// Report received · Admin team notified</div>
-      <div class="success-desc">Your report has been sent to the FN SMP admin team via Discord. We'll look into it ASAP.</div>
+      <div class="success-title">Email<br/>Draft Ready</div>
+      <div class="success-sub">// Not sent yet · Press Send in your email app</div>
+      <div class="success-desc">Your email app should open with the report filled in. It only reaches FN Squad when you send it. If nothing opened, email <a href="mailto:fnsquadofficial@gmail.com">fnsquadofficial@gmail.com</a> and quote your report ID.</div>
       <div class="report-id-chip" onclick="copyReportId()" title="Click to copy">
         <div>
           <div class="report-id-label">Report ID</div>
@@ -1013,7 +1021,7 @@
       </div>
       <div class="success-actions">
         <button class="btn-another" onclick="resetForm()">Submit Another</button>
-        <a href="https://faizzzlol.github.io/freakyniggas/minecraft/fnsmp.html" class="btn-home">← Back to FN SMP</a>
+        <a href="/freakyniggas/minecraft/fnsmp.html" class="btn-home">← Back to FN SMP</a>
       </div>
     </div>
 
@@ -1024,13 +1032,13 @@
     <div class="footer-inner">
       <div class="foot-left">
         <div class="foot-logo">
-          <img src="https://faizzzlol.github.io/freakyniggas/FreakyNiggasLogo.png" alt="FN"
+          <img src="/freakyniggas/FreakyNiggasLogo.png" alt="FN"
                onerror="this.style.display='none'"/>
           <span class="foot-wordmark">Freaky Niggas</span>
         </div>
         <ul class="foot-links">
-          <li><a href="https://faizzzlol.github.io/freakyniggas/">Home</a></li>
-          <li><a href="https://faizzzlol.github.io/freakyniggas/minecraft/fnsmp.html">FN SMP</a></li>
+          <li><a href="/freakyniggas/">Home</a></li>
+          <li><a href="/freakyniggas/minecraft/fnsmp.html">FN SMP</a></li>
         </ul>
       </div>
       <div class="foot-right">
@@ -1043,7 +1051,8 @@
     // ═══════════════════════════════════════════════════════
     // CONSTANTS
     // ═══════════════════════════════════════════════════════
-    const WEBHOOK = 'https://discord.com/api/webhooks/1495786201116966953/0_UCmWj7-X3gbhLtSfMBvrmMtuudpQBr_J0b8h2zwAIRCNg4WWJrSIzCKGUlxvu4KrUY';
+    // Reports open as an email draft. Never put a Discord webhook or other secret in page code.
+    const REPORT_EMAIL = 'fnsquadofficial@gmail.com';
 
     const TYPE_CONFIG = {
       bug:        { label: 'Bug Report',     emoji: '🐛', color: 0xf87171 },
@@ -1188,115 +1197,6 @@
     }
 
     // ═══════════════════════════════════════════════════════
-    // BUILD DISCORD EMBED
-    // ═══════════════════════════════════════════════════════
-    function buildEmbed(data, reportId) {
-      const cfg    = TYPE_CONFIG[data.type];
-      const now    = new Date();
-      const ts     = now.toISOString();
-
-      // ── Common fields ──
-      const fields = [
-        {
-          name:   '👤  Reporter',
-          value:  `\`${data.ign}\``,
-          inline: true,
-        },
-        {
-          name:   '🎮  Platform',
-          value:  data.platform === 'Bedrock' ? '🟢 Bedrock' : '🟠 Java',
-          inline: true,
-        },
-        {
-          name:   '🏷️  Type',
-          value:  `${cfg.emoji} ${cfg.label}`,
-          inline: true,
-        },
-      ];
-
-      // ── Type-specific fields ──
-      if (data.type === 'bug') {
-        if (data.severity) {
-          fields.push({ name: `🔥  Severity`, value: `${SEV_EMOJI[data.severity] || ''} **${data.severity}**`, inline: true });
-        }
-        if (data.expected || data.actual) {
-          fields.push({
-            name: '↔️  Behaviour',
-            value: [
-              data.expected ? `**Expected:** ${data.expected}` : null,
-              data.actual   ? `**Actual:** ${data.actual}`     : null,
-            ].filter(Boolean).join('\n'),
-            inline: false,
-          });
-        }
-        if (data.steps && data.steps.trim()) {
-          fields.push({
-            name: '🔁  Steps to Reproduce',
-            value: data.steps.length > 900 ? data.steps.slice(0, 900) + '...' : data.steps,
-            inline: false,
-          });
-        }
-      }
-
-      if (data.type === 'issue') {
-        if (data.when) {
-          fields.push({ name: '🕐  When', value: data.when, inline: true });
-        }
-        if (data.severity) {
-          fields.push({ name: '🔥  Severity', value: `${SEV_EMOJI[data.severity] || ''} **${data.severity}**`, inline: true });
-        }
-      }
-
-      if (data.type === 'player') {
-        fields.push(
-          { name: '🎯  Accused Player',   value: `\`${data.accused}\``, inline: true },
-          { name: '🎮  Accused Platform', value: data.accusedPlatform,  inline: true },
-          { name: '📌  Violation',        value: data.violation,        inline: true },
-        );
-      }
-
-      if (data.type === 'suggestion') {
-        fields.push({ name: '📂  Category', value: data.suggestCat, inline: true });
-      }
-
-      // ── Description ──
-      const descValue = data.desc.length > 1024 ? data.desc.slice(0, 1021) + '...' : data.desc;
-      fields.push({
-        name:   '📝  Description',
-        value:  descValue,
-        inline: false,
-      });
-
-      // ── Extra notes ──
-      if (data.extra && data.extra.trim()) {
-        fields.push({
-          name:   '💬  Additional Notes',
-          value:  data.extra,
-          inline: false,
-        });
-      }
-
-      // ── Report ID ──
-      fields.push({
-        name:   '🆔  Report ID',
-        value:  `\`${reportId}\``,
-        inline: true,
-      });
-
-      return {
-        title:       `${cfg.emoji}  ${data.title}`,
-        description: `New **${cfg.label}** from FN SMP`,
-        color:       cfg.color,
-        fields,
-        footer: {
-          text: `FN SMP Report System · ${data.type.toUpperCase()}`,
-          icon_url: 'https://faizzzlol.github.io/freakyniggas/FreakyNiggasLogo.png',
-        },
-        timestamp: ts,
-      };
-    }
-
-    // ═══════════════════════════════════════════════════════
     // SUBMIT
     // ═══════════════════════════════════════════════════════
     async function submitReport() {
@@ -1350,51 +1250,31 @@
       const btn = document.getElementById('btn-submit');
       btn.disabled  = true;
       btn.classList.add('loading');
-      btn.innerHTML = '<div class="spinner"></div> Sending...';
+      btn.innerHTML = '<div class="spinner"></div> Opening email...';
       hideError();
 
-      // Role mention based on type
-      const cfg  = TYPE_CONFIG[selectedType];
-      const embed = buildEmbed(data, reportId);
-
-      // Priority ping for high severity or player reports
-      let content = '';
-      if (data.type === 'player')                                content = '🚨 **NEW PLAYER REPORT** — Action may be required!';
-      else if (data.severity === 'High')                         content = '🔴 **HIGH SEVERITY REPORT** — Needs immediate attention!';
-      else if (data.type === 'bug' || data.type === 'issue')     content = `${cfg.emoji} New **${cfg.label}** submitted`;
-      else                                                        content = `${cfg.emoji} New **${cfg.label}** from ${ign}`;
-
-      const payload = {
-        content,
-        username:   'FN SMP Reports',
-        avatar_url: 'https://faizzzlol.github.io/freakyniggas/FreakyNiggasLogo.png',
-        embeds:     [embed],
+      // Build a plain-text email draft. Nothing is sent until the reporter presses Send in their email app.
+      const cfg = TYPE_CONFIG[selectedType];
+      const labels = {
+        ign: 'Your IGN', platform: 'Platform', title: 'Title', desc: 'Description', extra: 'Additional notes',
+        steps: 'Steps to reproduce', expected: 'Expected', actual: 'Actual', severity: 'Severity', when: 'When',
+        accused: 'Reported player', accusedPlatform: 'Reported player platform', violation: 'Rule broken', suggestCat: 'Category',
       };
-
-      try {
-        const res = await fetch(WEBHOOK, {
-          method:  'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body:    JSON.stringify(payload),
-        });
-
-        if (res.ok || res.status === 204) {
-          // Success
-          document.getElementById('main-content').style.display  = 'none';
-          const suc = document.getElementById('success-screen');
-          suc.style.display = 'block';
-          suc.classList.add('show');
-          document.getElementById('display-report-id').textContent = reportId;
-          window.scrollTo({ top: 0, behavior: 'smooth' });
-        } else {
-          const errText = await res.text().catch(() => '');
-          showError(`Discord rejected the report (HTTP ${res.status}). Try again in a moment.${errText ? ' — ' + errText.slice(0, 80) : ''}`);
-          resetBtn(btn);
-        }
-      } catch (err) {
-        showError(`Network error — check your connection and try again. (${err.message})`);
-        resetBtn(btn);
+      const lines = [`Report ID: ${reportId}`, `Type: ${cfg.label}`];
+      for (const [key, label] of Object.entries(labels)) {
+        if (data[key]) lines.push(`${label}: ${data[key]}`);
       }
+      lines.push('', 'Attach screenshots to this email if you have them. Redact unrelated names and personal details.');
+      const draft = `mailto:${REPORT_EMAIL}?subject=${encodeURIComponent(`FN SMP | ${cfg.label} | ${title}`)}&body=${encodeURIComponent(lines.join('\n'))}`;
+
+      window.location.href = draft;
+      document.getElementById('main-content').style.display = 'none';
+      const suc = document.getElementById('success-screen');
+      suc.style.display = 'block';
+      suc.classList.add('show');
+      document.getElementById('display-report-id').textContent = reportId;
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      resetBtn(btn);
     }
 
     function resetBtn(btn) {
